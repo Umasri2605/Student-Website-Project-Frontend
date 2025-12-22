@@ -63,6 +63,7 @@ export default function PaymentForm() {
             if (k !== "screenshot") fd.append(k, values[k]);
           });
           if (values.screenshot) fd.append("screenshot", values.screenshot);
+          console.log(fd);
           const res = await fetch("https://edupoly-website-backend.vercel.app/api/payment/add", {
             method: "POST",
             headers: { Authorization: `Bearer ${token}` },

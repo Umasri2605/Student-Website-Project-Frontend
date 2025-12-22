@@ -23,9 +23,9 @@ import AdminStudents from './admin/ViewRegistrations.jsx';
 import ChangePassword from './user/ChangePassword.jsx';
 import AddTechnology from './admin/AddTechnology.jsx';
 import ManageTechnologies from './admin/ManageTechnology.jsx';
-import PaymentForm from './payment/PaymentForm.jsx';
 import PendingPayments from './payment/PaymentPending.jsx';
 import UserPayments from './user/UserPayments.jsx';
+import PaymentForm from './payment/PaymentForm.jsx';
   const router = createBrowserRouter([
     {
         path:"/",
