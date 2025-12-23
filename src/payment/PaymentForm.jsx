@@ -7,7 +7,7 @@ export default function PaymentForm() {
   const [registrations, setRegistrations] = useState([]);
   const user = JSON.parse(localStorage.getItem("user"));
   const token = localStorage.getItem("token");
-    useEffect(() => {
+  useEffect(() => {
     async function load() {
       const user = JSON.parse(localStorage.getItem("user"));
       console.log("USER =", user);
